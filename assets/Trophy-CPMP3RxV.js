@@ -1,0 +1,1 @@
+import{O as e}from"./index-DO2DVzPz.js";var t=e();function n({size:e=16}){return(0,t.jsx)(`img`,{className:`trophy-img`,src:`/icons/trophy.png`,alt:``,height:e,width:Math.round(55/128*e),loading:`lazy`})}export{n as t};

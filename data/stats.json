@@ -1,0 +1,39 @@
+{
+ "scorers": [
+  {
+   "id": "448586",
+   "name": "H G OH",
+   "code": "KOR",
+   "goals": 1,
+   "ownGoals": 0
+  },
+  {
+   "id": "395084",
+   "name": "HWANG Inbeom",
+   "code": "KOR",
+   "goals": 1,
+   "ownGoals": 0
+  },
+  {
+   "id": "429157",
+   "name": "Julian QUINONES",
+   "code": "MEX",
+   "goals": 1,
+   "ownGoals": 0
+  },
+  {
+   "id": "441170",
+   "name": "Ladislav KREJCI",
+   "code": "CZE",
+   "goals": 1,
+   "ownGoals": 0
+  },
+  {
+   "id": "356731",
+   "name": "RAÚL",
+   "code": "MEX",
+   "goals": 1,
+   "ownGoals": 0
+  }
+ ]
+}
